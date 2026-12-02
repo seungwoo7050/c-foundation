@@ -1,23 +1,27 @@
 # seungwoo7050
 
-[Portfolio](https://seungwoo7050.vercel.app) · [seungwoo7050@gmail.com](mailto:seungwoo7050@gmail.com)
-
-모든 문서(`*.md`)는 `git commit --amend`로 하나의 커밋으로 관리합니다.
+[seungwoo7050@gmail.com](mailto:seungwoo7050@gmail.com)
 
 ---
 
 ## TypeScript
 
-### Frontend
-- **[horang](https://github.com/seungwoo7050/horang)**: 한국 방문 외국인을 위한 7개 언어 오프라인 여행 안내 웹 앱 (Next.js)
-- **[medi-bridge](https://github.com/seungwoo7050/medi-bridge)**: 네이버 지도에서 병원별 다중 플랫폼 비급여 가격을 최저가순으로 비교하는 Chrome 확장 프로그램
-- **[typography-playground](https://github.com/seungwoo7050/typography-playground)**: 유니코드 스타일 변환기 및 WebGL2/Web Worker 키네틱 타이포그래피 스튜디오
-- **[portfolio-template](https://github.com/seungwoo7050/42web-workspace/tree/portfolio-template)**: JSON 콘텐츠와 5종 디자인 렌더러를 분리한 Next.js 16 포트폴리오 템플릿
-
 ### Full-stack
-- **[node-order](https://github.com/seungwoo7050/node-order)**: 소규모 판매자를 위한 온라인 쇼핑몰 및 백오피스 (NestJS, Next.js, PostgreSQL, Redis)
-- **[hamkke](https://github.com/seungwoo7050/hamkke)**: 장거리 연애 커플을 위한 2인 전용 웹 및 Android 앱 (Next.js, tRPC, Prisma, Capacitor)
+- **[node-order](https://github.com/seungwoo7050/node-order)** ([라이브 데모](https://shop.161-33-38-36.sslip.io/shop)): 소규모 판매자를 위한 온라인 쇼핑몰 및 백오피스 (NestJS, Next.js, PostgreSQL, Redis)
+- **[hamkke](https://github.com/seungwoo7050/hamkke)** ([라이브 데모](https://hamkke-sooty.vercel.app), [바로 체험](https://hamkke-sooty.vercel.app/demo)): 장거리 연애 커플을 위한 2인 전용 웹 및 Android 앱 (Next.js, tRPC, Prisma, Capacitor)
 - **[pong-pong](https://github.com/seungwoo7050/42web-workspace/tree/pong-pong)**: 50ms 서버 사이드 물리 연산과 클라이언트 선형 보간 기반 실시간 멀티플레이어 Pong 게임
+
+### Frontend
+- **[horang](https://github.com/seungwoo7050/horang)** ([라이브 데모](https://horang.seungwoo7050.workers.dev)): 한국 방문 외국인을 위한 7개 언어 오프라인 여행 안내 웹 앱 (Next.js)
+- **[medi-bridge](https://github.com/seungwoo7050/medi-bridge)** ([라이브 데모](https://medi-bridge.seungwoo7050.workers.dev)): 네이버 지도에서 병원별 다중 플랫폼 비급여 가격을 최저가순으로 비교하는 Chrome 확장 프로그램 및 웹
+- **[typography-playground](https://github.com/seungwoo7050/typography-playground)** ([라이브 데모](https://typography-playground.seungwoo7050.workers.dev)): 유니코드 스타일 변환기 및 WebGL2/Web Worker 키네틱 타이포그래피 스튜디오
+- **[portfolio-template](https://github.com/seungwoo7050/42web-workspace/tree/portfolio-template)** ([아카이브 데모](https://seungwoo7050.vercel.app)): JSON 콘텐츠와 5종 디자인 렌더러를 분리한 Next.js 16 포트폴리오 템플릿
+
+## Go
+- **[idemguard](https://github.com/seungwoo7050/idemguard)**: RFC 8785 요청 지문 대조와 동시 요청 응답 공유를 지원하는 HTTP 멱등성 미들웨어 및 리버스 프록시
+- **[pgrelay](https://github.com/seungwoo7050/pgrelay)**: 외부 메시지 브로커 없는 PostgreSQL 트랜잭셔널 아웃박스 및 웹훅 전달 엔진
+- **[aigate](https://github.com/seungwoo7050/aigate)**: 외부 LLM 및 HTTP API 호출 장애 격리, 서킷 브레이커, 요청 병합, SSE 스트리밍 게이트웨이
+- **[rolltrace](https://github.com/seungwoo7050/rolltrace)**: W3C Trace Context 전파, OTLP 수집 및 카나리 배포 SLO 자동 롤백 관측성 데몬
 
 ## C
 - **[c-foundation](https://github.com/seungwoo7050/42c-workspace/tree/c-foundation)**: 문자, 메모리, 문자열, 연결 리스트 함수 43개 정적 라이브러리
