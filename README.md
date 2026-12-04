@@ -7,12 +7,12 @@
 ## TypeScript
 
 ### Full-stack
+- **[hamkke](https://github.com/seungwoo7050/hamkke)** ([라이브 데모](https://hamkke-sooty.vercel.app), [바로 체험](https://hamkke-sooty.vercel.app/demo)): 장거리 연애 커플을 위한 2인 전용 웹 및 Android 앱 (Next.js, tRPC, Prisma, PostgreSQL, Supabase, Capacitor)
 - **[node-order](https://github.com/seungwoo7050/node-order)** ([라이브 데모](https://shop.161-33-38-36.sslip.io/shop)): 소규모 판매자를 위한 온라인 쇼핑몰 및 백오피스 (NestJS, Next.js, PostgreSQL, Redis)
-- **[hamkke](https://github.com/seungwoo7050/hamkke)** ([라이브 데모](https://hamkke-sooty.vercel.app), [바로 체험](https://hamkke-sooty.vercel.app/demo)): 장거리 연애 커플을 위한 2인 전용 웹 및 Android 앱 (Next.js, tRPC, Prisma, Capacitor)
 - **[pong-pong](https://github.com/seungwoo7050/42web-workspace/tree/pong-pong)**: 50ms 서버 사이드 물리 연산과 클라이언트 선형 보간 기반 실시간 멀티플레이어 Pong 게임
 
 ### Frontend
-- **[horang](https://github.com/seungwoo7050/horang)** ([라이브 데모](https://horang.seungwoo7050.workers.dev)): 한국 방문 외국인을 위한 7개 언어 오프라인 여행 안내 웹 앱 (Next.js)
+- **[horang](https://github.com/seungwoo7050/horang)** ([라이브 데모](https://horang.seungwoo7050.workers.dev)): 한국 방문 외국인을 위한 7개 언어 오프라인 여행 안내 웹 앱 (Next.js, Service Worker, Cloudflare Workers)
 - **[medi-bridge](https://github.com/seungwoo7050/medi-bridge)** ([라이브 데모](https://medi-bridge.seungwoo7050.workers.dev)): 네이버 지도에서 병원별 다중 플랫폼 비급여 가격을 최저가순으로 비교하는 Chrome 확장 프로그램 및 웹
 - **[typography-playground](https://github.com/seungwoo7050/typography-playground)** ([라이브 데모](https://typography-playground.seungwoo7050.workers.dev)): 유니코드 스타일 변환기 및 WebGL2/Web Worker 키네틱 타이포그래피 스튜디오
 - **[portfolio-template](https://github.com/seungwoo7050/42web-workspace/tree/portfolio-template)** ([아카이브 데모](https://seungwoo7050.vercel.app)): JSON 콘텐츠와 5종 디자인 렌더러를 분리한 Next.js 16 포트폴리오 템플릿
